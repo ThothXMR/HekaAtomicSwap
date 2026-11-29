@@ -1,0 +1,7 @@
+# Release evidence
+
+The checked-in inputs target `SwapCreator.sol:SwapCreator` at Solidity 0.8.20 and reproduce the original executable code and metadata. The deployment verifier checks independently against a trusted RPC. Native ETH is the qualified asset for Heka's current ETH/XMR route. Although the escrow has ERC-20 entry points, Heka has not qualified those as part of this route.
+
+Local contract tests cover a direct claim, refund, exact amount accounting and the unsafe deadline windows. Sepolia and Monero stagenet qualify the cross-chain wallet and maker flow. Keep testnet and mainnet evidence separate and publish redacted case results tied to precise versions. An earlier capped mainnet swap used the predecessor escrow. Its result does not establish a full live swap on this deployment.
+
+Before opening a beta, publish the final cross-chain test matrix, independently review the escrow and wallet recovery assumptions, make exact tagged client source and build instructions available, and verify the distribution artifacts and update path. Cover node loss, restart around deadlines, stale offers, wrong chain or contract, reorg handling, backup and restore, and third-party RPC failure. Record known limitations and the supported chain and asset pairs. A reproducible bytecode match establishes what was deployed. It does not certify every integration or provide an independent security audit.

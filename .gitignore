@@ -1,0 +1,7 @@
+__pycache__/
+.env
+.env.*
+*.pem
+*.key
+*.wallet
+*.keys

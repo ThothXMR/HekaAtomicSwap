@@ -1,0 +1,11 @@
+{
+  "contract": "SwapCreator.sol:SwapCreator",
+  "release": "heka-v1",
+  "upstreamCommit": "bd1e502cec0bf89efb88ddaeebdbc7a75f87f0ae",
+  "compiler": "0.8.20+commit.a1b79de6",
+  "compilerSha256": "0479d44fdf9c501c25337fdc540419f1593b884a87b47f023da4f1c700fda782",
+  "creationSha256": "738756deceab6c3d44f7ff4d6aac0a5010bcebe96dac8f05ac26f081c7398528",
+  "runtimeSha256": "a3e3c6aa249139f171fd1df9681be0e045784032963144ed90ec7405112230f8",
+  "runtimeBytes": 5116,
+  "constructorArgs": []
+}

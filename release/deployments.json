@@ -1,0 +1,14 @@
+{
+  "mainnet": {
+    "chainId": 1,
+    "genesis": "0xd4e56740f876aef8c010b86a40d5f56745a118d0906a34e69aec8c0db1cb8fa3",
+    "address": "0x63ec48649150b01e015bc65008369ffac845747a",
+    "transaction": "0xe80c9ea51697b835656555298086f8b5676733f91087fdcbbcc59fd264f5dfc3"
+  },
+  "sepolia": {
+    "chainId": 11155111,
+    "genesis": "0x25a5cc106eea7138acab33231d7160d69cb777ee0c2c553fcddf5138993e6dd9",
+    "address": "0x2579b4B3128D7640A1a034beaE0bb1B4dda8dFDb",
+    "transaction": "0x4ae15b8ec44a4149094a9212a3a48e394c46019af24b0fe7489ece9e25564ab8"
+  }
+}
